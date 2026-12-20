@@ -1,0 +1,19 @@
+<div class="container">
+    <h1>BMI CALCULATOR IN ANGULAR</h1>
+    <div class="input-group">
+        <label>Weight(kg) : <input type="number" placeholder="Enter your weight" [(ngModel)]="weight">
+        </label>
+    </div>
+    <div class="input-group">
+        <label>
+            Height (cm) : <input type="number" placeholder="Enter your height" [(ngModel)]="height">
+        </label>
+    </div>
+    <button (click)="calculateBMI()">Calculate</button>
+    @if (bmi!==null){
+    <div class="result">
+        <h3>Your BMI : {{bmi}}</h3>
+        <h3>status : {{status}}</h3>
+    </div>
+    }
+</div>
